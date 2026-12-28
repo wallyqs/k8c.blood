@@ -1,0 +1,4 @@
+bin/
+.blood/
+/k8c-kubectl
+/k8c_kubectl
